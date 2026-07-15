@@ -1,2 +1,2 @@
 # Hybrid-Architecture-for-Sentiment-Analysis-with-Sarcasm-Detection-for-Multi-Domain-Text-
-Hybrid Architecture for Sentiment Analysis with Sarcasm Detection for Multi-Domain Text is a hybrid NLP system that combines RoBERTa-based sentiment analysis with TF-IDF and Logistic Regression for sarcasm detection. It also uses emoji conflict detection for more accurate, explainable, near real-time predictions
+hello everyone
